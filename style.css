@@ -174,3 +174,8 @@ footer {
 .card[open] .closed-text {
     display: inline;
 }
+
+.card .click-guide,
+.card .click-guide span {
+    font-size: 10px !important;
+}
