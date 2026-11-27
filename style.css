@@ -163,7 +163,7 @@ footer {
 .click-guide {
     display: block;
     color: #83aebb;
-    font-size: 10px;
+    font-size: 12px;
     margin-top: 12px;
 }
 
@@ -177,5 +177,5 @@ footer {
 
 .card .click-guide,
 .card .click-guide span {
-    font-size: 10px !important;
+    font-size: 12px !important;
 }
